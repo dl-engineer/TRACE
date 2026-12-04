@@ -20,5 +20,28 @@
     "primary_metric": "f1_score",
     "pr_number": 1,
     "submission_sha256": "9c0c84285cbac8ab072f2f2cb6c2b7a689609a6607f52e08517322db21c71bdc"
+  },
+  {
+    "rank": 1,
+    "timestamp_utc": "2026-12-04T10:25:20Z",
+    "benchmark_id": "trace-v1",
+    "team": "DL_Engr",
+    "type": "human",
+    "model": "GraphSSDLite",
+    "notes": "20 epochs from scratch on the full official training partition; fixed four-neighbour graph message-passing adapters on six SSDLite feature-pyramid maps.",
+    "run": {
+      "seed": 25,
+      "threads": 4,
+      "epochs": 20,
+      "weights": "none",
+      "weights_backbone": "none"
+    },
+    "score": 0.15961622328826863,
+    "metrics": {
+      "f1_score": 0.15961622328826863
+    },
+    "primary_metric": "f1_score",
+    "pr_number": 2,
+    "submission_sha256": "b78397285cba6f6a0c61f4e892638e244348a9a50b9d345aa08f82cb0ea56102"
   }
 ]
